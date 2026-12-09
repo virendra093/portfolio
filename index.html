@@ -1,11 +1,68 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark" data-palette="aurora">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-portfolio</title>
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="theme-color" content="#0A0A0A" />
+
+    <title>Virendra Patil | Java Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Virendra Patil, a Java developer from Pune: projects, skills, interactive Java internals playground and ways to collaborate."
+    />
+    <link rel="canonical" href="https://[your-domain].vercel.app/" />
+
+    <!-- Open Graph / Twitter: update the URL, then add public/og-image.png (1200x630) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Virendra Patil Java Backend Developer" />
+    <meta
+      property="og:description"
+      content="Java, Spring Boot and SQL projects, plus an interactive Java internals playground."
+    />
+    <meta property="og:url" content="https://[your-domain].vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://[your-domain].vercel.app/og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before first paint to avoid a flash -->
+    <script>
+      try {
+        var t = JSON.parse(localStorage.getItem("theme"));
+        if (t === "light") document.documentElement.classList.remove("dark");
+      } catch (e) {}
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "[YOUR NAME]",
+        "jobTitle": "Java Backend Developer",
+        "url": "https://[your-domain].vercel.app/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pune",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/[your-username]",
+          "https://www.linkedin.com/in/[your-profile]"
+        ]
+      }
+    </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
